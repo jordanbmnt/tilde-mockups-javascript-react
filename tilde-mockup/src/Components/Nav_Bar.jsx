@@ -1,3 +1,8 @@
+
+import { Tooltip, IconButton,  } from '@mui/material';
+import DeleteIcon from '@mui/material/Icon';
+
+
 function Nav() {
     return (
       <div className="Nav-Bar">
@@ -5,6 +10,11 @@ function Nav() {
             {/* Profile Icon */}
         </div>
         <div className="Nav-Option">
+        <Tooltip title="Delete" placement="right">
+            <IconButton>
+                <DeleteIcon />
+            </IconButton>
+        </Tooltip>
             {/* Board */}
         </div>
         <div className="Nav-Option">

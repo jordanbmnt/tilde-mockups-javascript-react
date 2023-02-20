@@ -43,6 +43,9 @@
 }
 
 .Nav-Option{
+  display: flex;
+  align-items: center;
+  justify-content: center;
   box-shadow:  2px 3px 10px -1px rgba(0, 0, 0, 0.16);
   border: 1px solid rgba(0, 0, 0, 0.046);
   border-radius: 3px;
