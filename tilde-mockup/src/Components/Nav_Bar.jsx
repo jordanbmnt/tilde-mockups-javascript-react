@@ -1,35 +1,60 @@
-
+import { User, Presentation, ChartLine, UserGear, Gauge, Hand, Atom } from "phosphor-react";
 import { Tooltip, IconButton,  } from '@mui/material';
-import DeleteIcon from '@mui/material/Icon';
 
 
 function Nav() {
     return (
       <div className="Nav-Bar">
         <div className="Nav-Option, Profile">
+            <User size={32}/>
             {/* Profile Icon */}
         </div>
         <div className="Nav-Option">
-        <Tooltip title="Delete" placement="right">
-            <IconButton>
-                <DeleteIcon />
-            </IconButton>
-        </Tooltip>
+            <Tooltip title="My Board" placement="right">
+                <IconButton>
+                    <Presentation />
+                </IconButton>
+            </Tooltip>
             {/* Board */}
         </div>
         <div className="Nav-Option">
+            <Tooltip title="Actions" placement="right">
+                <IconButton>
+                    <ChartLine />
+                </IconButton>
+            </Tooltip>
             {/* Actions */}
         </div>
         <div className="Nav-Option">
+            <Tooltip title="Dashboard" placement="right">
+                <IconButton>
+                    <UserGear />
+                </IconButton>
+            </Tooltip>
             {/* Dashboard */}
         </div>
         <div className="Nav-Option">
+            <Tooltip title="Review Performance" placement="right">
+                <IconButton>
+                    <Gauge />
+                </IconButton>
+            </Tooltip>
             {/* Review Performance */}
         </div>
         <div className="Nav-Option">
+            <Tooltip title="Hesk" placement="right">
+                <IconButton>
+                    <Hand />
+                </IconButton>
+            </Tooltip>
             {/* Hesk */}
         </div>
         <div className="Nav-Option">
+            <Tooltip title="Umuzi" placement="right">
+                <IconButton>
+                    <Atom />
+                </IconButton>
+            </Tooltip>
             {/* Umuzi */}
         </div>
       </div>
