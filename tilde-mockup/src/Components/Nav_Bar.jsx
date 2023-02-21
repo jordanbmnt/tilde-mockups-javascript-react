@@ -12,7 +12,7 @@ function Nav() {
         <div className="Nav-Option">
             <Tooltip title="My Board" placement="right">
                 <IconButton>
-                    <Presentation />
+                    <Presentation color="black" />
                 </IconButton>
             </Tooltip>
             {/* Board */}
@@ -20,7 +20,7 @@ function Nav() {
         <div className="Nav-Option">
             <Tooltip title="Actions" placement="right">
                 <IconButton>
-                    <ChartLine />
+                    <ChartLine color="black" />
                 </IconButton>
             </Tooltip>
             {/* Actions */}
@@ -28,7 +28,7 @@ function Nav() {
         <div className="Nav-Option">
             <Tooltip title="Dashboard" placement="right">
                 <IconButton>
-                    <UserGear />
+                    <UserGear color="black" />
                 </IconButton>
             </Tooltip>
             {/* Dashboard */}
@@ -36,7 +36,7 @@ function Nav() {
         <div className="Nav-Option">
             <Tooltip title="Review Performance" placement="right">
                 <IconButton>
-                    <Gauge />
+                    <Gauge color="black" />
                 </IconButton>
             </Tooltip>
             {/* Review Performance */}
@@ -44,7 +44,7 @@ function Nav() {
         <div className="Nav-Option">
             <Tooltip title="Hesk" placement="right">
                 <IconButton>
-                    <Hand />
+                    <Hand color="black" />
                 </IconButton>
             </Tooltip>
             {/* Hesk */}
@@ -52,7 +52,7 @@ function Nav() {
         <div className="Nav-Option">
             <Tooltip title="Umuzi" placement="right">
                 <IconButton>
-                    <Atom />
+                    <Atom color="black" />
                 </IconButton>
             </Tooltip>
             {/* Umuzi */}
