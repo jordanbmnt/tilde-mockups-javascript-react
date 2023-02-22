@@ -1,14 +1,14 @@
-import './App.css';
-import Nav from './Components/Nav_Bar';
+import "./App.css";
+import Nav from "./Components/Nav_Bar";
 import { Atom } from "phosphor-react";
-import Board from './Components/Board';
+import Board from "./Components/Board";
 
 function App() {
   return (
-    <div className="App">
+    <div className='App'>
       <Nav></Nav>
-      <header className="App-header">
-        <Atom size={32}/>
+      <header className='App-header'>
+        <Atom size={32} />
         <h1>Tilde</h1>
       </header>
       <Board></Board>
