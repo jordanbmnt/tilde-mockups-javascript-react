@@ -9,7 +9,7 @@ import {
 } from "phosphor-react";
 import { Tooltip, IconButton } from "@mui/material";
 
-function Nav() {
+function NavBar() {
   return (
     <div className='Nav-Bar'>
       <div className='Nav-Option, Profile'>
@@ -68,4 +68,4 @@ function Nav() {
   );
 }
 
-export default Nav;
+export default NavBar;

@@ -1,16 +1,13 @@
 import "./App.css";
-import Nav from "./Components/Nav_Bar";
-import { Atom } from "phosphor-react";
+import NavBar from "./Components/Nav_Bar";
 import Board from "./Components/Board";
+import TildeHeader from "./Components/Tilde_Header";
 
 function App() {
   return (
     <div className='App'>
-      <Nav></Nav>
-      <header className='App-header'>
-        <Atom size={32} />
-        <h1>Tilde</h1>
-      </header>
+      <NavBar></NavBar>
+      <TildeHeader></TildeHeader>
       <Board></Board>
     </div>
   );

@@ -5,6 +5,11 @@
   align-items: center;
 }
 
+.Burger-Menu{
+  position: absolute;
+  left: 20px;
+}
+
 .Board{
   align-items: center;
   justify-content: center;
