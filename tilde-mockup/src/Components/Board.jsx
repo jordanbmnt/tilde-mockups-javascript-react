@@ -16,8 +16,9 @@ function Board() {
       sx={{
         width: "90vw",
         height: "70vh",
-        border: "1px solid grey",
         overflow: "hidden",
+        border: '1px solid grey',
+        borderRadius: '10px'
       }}
     >
       <Grid container spacing={3}>

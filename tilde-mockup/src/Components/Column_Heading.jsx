@@ -11,18 +11,21 @@ export default function ColumnHeading(prop) {
         height: "60px",
         position: "fixed",
         zIndex: 10,
-        backgroundColor: "grey",
+        backgroundColor: "#495bc1",
         justifyContent: "center",
         alignItems: "center",
+        color: 'whitesmoke',
+        borderRadius: '7px'
       }}
     >
       <Typography
-        variant='p'
+        variant='body2'
         sx={{
           padding: "10px 0",
         }}
       >
-        {prop.title} {`(${prop.length})`}
+        {prop.title} 
+        {`(${prop.length})`}
       </Typography>
     </Box>
   );

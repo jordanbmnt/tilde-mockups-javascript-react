@@ -9,7 +9,9 @@ import Typography from "@mui/material/Typography";
 export default function ProjectCard(prop) {
   return (
     <Box sx={{ minWidth: "100%" }}>
-      <Card variant='outlined'>
+      <Card sx={{
+        minHeight: "200px"
+      }} variant='outlined'>
         <React.Fragment>
           <CardContent>
             <Typography
