@@ -5,7 +5,6 @@ import CardActions from "@mui/material/CardActions";
 import CardContent from "@mui/material/CardContent";
 import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
-import { ListItem } from "@mui/material";
 
 export default function ProjectCard(prop) {
   return (
@@ -14,29 +13,30 @@ export default function ProjectCard(prop) {
         <React.Fragment>
           <CardContent>
             <Typography
-              sx={{ fontSize: "1vw" }}
+              sx={{ fontSize: "0.48rem" }}
               color='text.secondary'
               gutterBottom
             >
               {prop.CardInfo.ExtraInfo}
             </Typography>
-            <Typography sx={{ fontSize: "2vw" }} component='div'>
+            <Typography sx={{ fontSize: "1rem" }} component='div'>
               {prop.CardInfo.CardTitle}
             </Typography>
             <Typography
-              sx={{ mb: 1.5, fontSize: "1.6vw" }}
+              sx={{ mb: 1.5, fontSize: "0.6rem" }}
               color='text.secondary'
             >
-              adjective
+              {/* Add flavour buttons */}
+              flavours
             </Typography>
-            <Typography sx={{ fontSize: "1.1vw" }} variant='body2'>
+            <Typography sx={{ fontSize: "0.6rem" }} variant='body2'>
               Reviewers:
               <br />
               {prop.CardInfo.ReviewerList}
             </Typography>
           </CardContent>
           <CardActions>
-            <Button variant='outlined' sx={{ fontSize: "1.1vw" }}>
+            <Button variant='outlined' sx={{ fontSize: "0.5rem" }}>
               Learn More
             </Button>
           </CardActions>

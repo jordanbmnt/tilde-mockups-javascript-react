@@ -1,5 +1,5 @@
 import { Grid } from "@mui/material";
-import CardHeading from "./Column_Heading";
+import ColumnHeading from "./Column_Heading";
 import ColumnList from "./Column_List";
 
 export default function Column(prop) {
@@ -12,7 +12,10 @@ export default function Column(prop) {
         marginTop: "10px",
       }}
     >
-      <CardHeading title={prop.heading}></CardHeading>
+      <ColumnHeading
+        title={prop.heading}
+        length={prop.ColumnObject.CardDetails.length}
+      ></ColumnHeading>
       <br />
       <ColumnList CardObject={prop.ColumnObject}></ColumnList>
     </Grid>

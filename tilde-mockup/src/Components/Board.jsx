@@ -22,15 +22,11 @@ function Board() {
     >
       <Grid container spacing={3}>
         {headings.map((heading, i) => (
-          <Column
-           heading={headings[i]}
-           ColumnObject={CardInfo[i]}
-           ></Column>
+          <Column heading={heading} ColumnObject={CardInfo[i]}></Column>
         ))}
       </Grid>
     </Box>
   );
 }
-
 
 export default Board;

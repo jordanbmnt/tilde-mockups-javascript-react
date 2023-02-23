@@ -1,7 +1,7 @@
 import { Typography } from "@mui/material";
 import { Box } from "@mui/system";
 
-export default function CardHeading(prop) {
+export default function ColumnHeading(prop) {
   return (
     <Box
       sx={{
@@ -22,7 +22,7 @@ export default function CardHeading(prop) {
           padding: "10px 0",
         }}
       >
-        {prop.title}
+        {prop.title} {`(${prop.length})`}
       </Typography>
     </Box>
   );

@@ -8,9 +8,9 @@ export default function ColumnList(prop) {
         marginTop: "30px",
       }}
     >
-      {prop.CardObject.CardDetails.map((card, i) => (
+      {prop.CardObject.CardDetails.map((card) => (
         <ListItem>
-          <ProjectCard CardInfo={prop.CardObject.CardDetails[i]}></ProjectCard>
+          <ProjectCard CardInfo={card}></ProjectCard>
         </ListItem>
       ))}
     </List>
