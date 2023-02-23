@@ -1,7 +1,15 @@
 import { Box, Grid } from "@mui/material";
+import CardInfo from "../Database/CardInfo";
 import Column from "./Column";
 
 function Board() {
+  const headings = [
+    "Backlog",
+    "In Progress",
+    "Review Feedback",
+    "Review",
+    "Complete",
+  ];
   return (
     <Box
       className='Board'
@@ -13,14 +21,16 @@ function Board() {
       }}
     >
       <Grid container spacing={3}>
-        <Column heading='Backlog (10)'></Column>
-        <Column heading='In Progress (10)'></Column>
-        <Column heading='Review Feedback (10)'></Column>
-        <Column heading='Review (10)'></Column>
-        <Column heading='Complete (10)'></Column>
+        {headings.map((heading, i) => (
+          <Column
+           heading={headings[i]}
+           ColumnObject={CardInfo[i]}
+           ></Column>
+        ))}
       </Grid>
     </Box>
   );
 }
+
 
 export default Board;

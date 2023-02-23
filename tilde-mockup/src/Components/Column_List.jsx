@@ -1,28 +1,18 @@
 import { List, ListItem } from "@mui/material";
 import ProjectCard from "./Project_Card";
 
-export default function ColumnList() {
+export default function ColumnList(prop) {
   return (
     <List
       sx={{
         marginTop: "30px",
       }}
     >
-      <ListItem>
-        <ProjectCard></ProjectCard>
-      </ListItem>
-      <ListItem>
-        <ProjectCard></ProjectCard>
-      </ListItem>
-      <ListItem>
-        <ProjectCard></ProjectCard>
-      </ListItem>
-      <ListItem>
-        <ProjectCard></ProjectCard>
-      </ListItem>
-      <ListItem>
-        <ProjectCard></ProjectCard>
-      </ListItem>
+      {prop.CardObject.CardDetails.map((card, i) => (
+        <ListItem>
+          <ProjectCard CardInfo={prop.CardObject.CardDetails[i]}></ProjectCard>
+        </ListItem>
+      ))}
     </List>
   );
 }

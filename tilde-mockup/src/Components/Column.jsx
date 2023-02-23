@@ -14,7 +14,7 @@ export default function Column(prop) {
     >
       <CardHeading title={prop.heading}></CardHeading>
       <br />
-      <ColumnList></ColumnList>
+      <ColumnList CardObject={prop.ColumnObject}></ColumnList>
     </Grid>
   );
 }
