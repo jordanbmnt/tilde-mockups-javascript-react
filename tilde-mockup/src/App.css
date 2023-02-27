@@ -33,7 +33,6 @@
 }
 
 .Nav-Bar{
-  display: none;
   flex-flow: column;
   position: absolute;
   margin-left: 10px;
