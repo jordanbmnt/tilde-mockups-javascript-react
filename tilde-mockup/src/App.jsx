@@ -9,7 +9,8 @@ function App() {
   return (
     <div className='App'>
       <List className="Burger-Menu" size={32}></List>
-      <NavBar className='Nav-Bar'></NavBar>
+      <NavBar className='Nav-Bar'>
+      </NavBar>
       <TildeHeader></TildeHeader>
       <Board></Board>
     </div>

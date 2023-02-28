@@ -30,17 +30,18 @@ export default function Column(props) {
     >
        <ElevationScroll {...props}>
         <AppBar sx={{
-          position: 'relative',
-          zIndex: 80
+          position: 'sticky',
+          zIndex: 80,
+          backgroundImage: 'linear-gradient(65deg, #130739, #170a43, #160b3c)',
+          borderRadius: '10px',
         }}>
           <Toolbar>
-            <Typography variant="body2" component="div">
+            <Typography variant="body1" component="div">
               {props.heading}({props.ColumnObject.CardDetails.length})
             </Typography>
           </Toolbar>
         </AppBar>
       </ElevationScroll>
-
       <ColumnList CardObject={props.ColumnObject}></ColumnList>
     </Grid>
       </CssBaseline>

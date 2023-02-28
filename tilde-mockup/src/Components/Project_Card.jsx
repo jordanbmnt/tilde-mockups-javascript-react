@@ -1,10 +1,11 @@
 import * as React from "react";
 import Box from "@mui/material/Box";
 import Card from "@mui/material/Card";
-import CardActions from "@mui/material/CardActions";
 import CardContent from "@mui/material/CardContent";
 import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
+import { Stack } from "@mui/material";
+import { Eye, Info, Play } from "phosphor-react";
 
 export default function ProjectCard(prop) {
   return (
@@ -13,9 +14,7 @@ export default function ProjectCard(prop) {
         width: "100%"
       }}
     >
-      <Card
-        className='card'
-      >
+      <Card className='card'>
         <React.Fragment>
           <CardContent
             sx={{
@@ -39,8 +38,6 @@ export default function ProjectCard(prop) {
               sx={{ mb: 1.5, fontSize: "0.6rem", color: "white" }}
               color='text.secondary'
             >
-              {/* Add flavour buttons */}
-              flavours
             </Typography>
             <Typography
               sx={{ fontSize: "0.6rem", color: "white" }}
@@ -51,17 +48,26 @@ export default function ProjectCard(prop) {
               {prop.CardInfo.ReviewerList}
             </Typography>
           </CardContent>
-          <CardActions
+          <Stack
+            spacing={0.5}
+            justifyContent='flex-start'
             sx={{
-              display: "flex",
-              flexFlow: "column",
-              paddingLeft: 0,
+              marginBottom: "10px",
             }}
           >
-            <Button variant='outlined' sx={{ fontSize: "0.5rem" }}>
-              Learn More
+            <Button variant='outlined' sx={{ fontSize: "0.5rem", paddingLeft: 0 }}>
+              <Play size={15}></Play>
+              Start Topic
             </Button>
-          </CardActions>
+            <Button variant='outlined' sx={{ fontSize: "0.5rem", paddingLeft: 1 }}>
+              <Eye size={15}></Eye>
+              View Content
+            </Button>
+            <Button variant='outlined' sx={{ fontSize: "0.5rem", paddingLeft: 0 }}>
+              <Info size={15}></Info>
+              Details
+            </Button>
+          </Stack>
         </React.Fragment>
       </Card>
     </Box>
