@@ -40,7 +40,6 @@ export default function Column(props) {
           </Toolbar>
         </AppBar>
       </ElevationScroll>
-      <Toolbar />
 
       <ColumnList CardObject={props.ColumnObject}></ColumnList>
     </Grid>

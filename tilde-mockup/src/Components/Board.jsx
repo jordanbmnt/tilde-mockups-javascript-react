@@ -17,8 +17,6 @@ function Board() {
         width: "90vw",
         height: "70vh",
         overflow: "hidden",
-        border: '1px solid grey',
-        borderRadius: '10px'
       }}
     >
       <Grid container spacing={3}>
