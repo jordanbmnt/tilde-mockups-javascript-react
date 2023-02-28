@@ -11,7 +11,7 @@ export default function ProjectCard(prop) {
   return (
     <Box
       sx={{
-        width: "100%"
+        width: "100%",
       }}
     >
       <Card className='card'>
@@ -37,8 +37,7 @@ export default function ProjectCard(prop) {
             <Typography
               sx={{ mb: 1.5, fontSize: "0.6rem", color: "white" }}
               color='text.secondary'
-            >
-            </Typography>
+            ></Typography>
             <Typography
               sx={{ fontSize: "0.6rem", color: "white" }}
               variant='body2'
@@ -55,15 +54,24 @@ export default function ProjectCard(prop) {
               marginBottom: "10px",
             }}
           >
-            <Button variant='outlined' sx={{ fontSize: "0.5rem", paddingLeft: 0 }}>
+            <Button
+              variant='outlined'
+              sx={{ fontSize: "0.5rem", paddingLeft: 0 }}
+            >
               <Play size={15}></Play>
               Start Topic
             </Button>
-            <Button variant='outlined' sx={{ fontSize: "0.5rem", paddingLeft: 1 }}>
+            <Button
+              variant='outlined'
+              sx={{ fontSize: "0.5rem", paddingLeft: 1 }}
+            >
               <Eye size={15}></Eye>
               View Content
             </Button>
-            <Button variant='outlined' sx={{ fontSize: "0.5rem", paddingLeft: 0 }}>
+            <Button
+              variant='outlined'
+              sx={{ fontSize: "0.5rem", paddingLeft: 0 }}
+            >
               <Info size={15}></Info>
               Details
             </Button>

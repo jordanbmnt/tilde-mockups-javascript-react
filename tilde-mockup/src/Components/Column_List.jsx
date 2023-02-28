@@ -3,12 +3,14 @@ import ProjectCard from "./Project_Card";
 
 export default function ColumnList(prop) {
   return (
-    <List sx={{
-      display: 'flex',
-      flexFlow: 'column',
-    }}>
+    <List
+      sx={{
+        display: "flex",
+        flexFlow: "column",
+      }}
+    >
       {prop.CardObject.CardDetails.map((card) => (
-        <ListItem >
+        <ListItem>
           <ProjectCard CardInfo={card}></ProjectCard>
         </ListItem>
       ))}
