@@ -3,11 +3,7 @@ import ProjectCard from "./Project_Card";
 
 export default function ColumnList(prop) {
   return (
-    <List
-      sx={{
-        marginTop: "30px",
-      }}
-    >
+    <List>
       {prop.CardObject.CardDetails.map((card) => (
         <ListItem>
           <ProjectCard CardInfo={card}></ProjectCard>

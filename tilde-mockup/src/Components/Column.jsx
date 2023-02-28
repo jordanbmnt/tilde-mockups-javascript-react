@@ -1,10 +1,26 @@
-import { Grid } from "@mui/material";
-import ColumnHeading from "./Column_Heading";
+import * as React from 'react';
+import { AppBar, CssBaseline, Grid, Toolbar,  Typography, useScrollTrigger } from "@mui/material";
 import ColumnList from "./Column_List";
 
-export default function Column(prop) {
+
+function ElevationScroll(props) {
+  const { children, window } = props;
+  const trigger = useScrollTrigger({
+    disableHysteresis: true,
+    threshold: 0,
+    target: window ? window() : undefined,
+  });
+  return React.cloneElement(children, {
+    elevation: trigger ? 4 : 0,
+  });
+}
+
+
+export default function Column(props) {
   return (
-    <Grid
+    <React.Fragment>
+      <CssBaseline>
+      <Grid
       xs={2.4}
       sx={{
         overflowY: "scroll",
@@ -12,12 +28,23 @@ export default function Column(prop) {
         marginTop: "10px",
       }}
     >
-      <ColumnHeading
-        title={prop.heading}
-        length={prop.ColumnObject.CardDetails.length}
-      ></ColumnHeading>
-      <br />
-      <ColumnList CardObject={prop.ColumnObject}></ColumnList>
+       <ElevationScroll {...props}>
+        <AppBar sx={{
+          position: 'relative',
+          zIndex: 80
+        }}>
+          <Toolbar>
+            <Typography variant="body2" component="div">
+              {props.heading}({props.ColumnObject.CardDetails.length})
+            </Typography>
+          </Toolbar>
+        </AppBar>
+      </ElevationScroll>
+      <Toolbar />
+
+      <ColumnList CardObject={props.ColumnObject}></ColumnList>
     </Grid>
+      </CssBaseline>
+    </React.Fragment>
   );
 }
