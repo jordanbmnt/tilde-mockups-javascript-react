@@ -1,6 +1,6 @@
 import { Box, Grid } from "@mui/material";
-import CardInfo from "../Database/CardInfo";
-import Column from "./Column";
+import CardInfo from "../Database/Card_Info";
+import Column from "../Components/Column";
 
 function Board() {
   const headings = [
