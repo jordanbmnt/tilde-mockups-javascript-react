@@ -22,13 +22,13 @@ function NavBar() {
           </IconButton>
         </Tooltip>
       </Link>
-      <div className='Nav-Option'>
+      <Link href="/actions" className='Nav-Option'>
         <Tooltip title='Actions' placement='right'>
           <IconButton>
             <ChartLine color='white' />
           </IconButton>
         </Tooltip>
-      </div>
+      </Link>
       <div className='Nav-Option'>
         <Tooltip title='Dashboard' placement='right'>
           <IconButton>

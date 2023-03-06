@@ -1,10 +1,15 @@
+body{
+  background-color: #090221;
+  overflow-x: hidden;
+}
+
 .App {
   text-align: center;
   display: flex;
   flex-flow: column;
   align-items: center;
-  background-color: #090221;
   height: 100vh;
+  background-color: #090221;
 }
 
 .Burger-Menu{
@@ -28,6 +33,7 @@
   width: calc(100vw - 1px);
   min-height: 10vh;
   display: flex;
+  position: static;
   flex-direction: row;
   align-items: center;
   justify-content: center;

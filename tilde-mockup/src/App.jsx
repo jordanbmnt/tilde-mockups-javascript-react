@@ -5,6 +5,7 @@ import { List, X } from "phosphor-react";
 import Board from "./Pages/Board_Page";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { useState } from "react";
+import Actions from "./Pages/Actions_Page";
 
 function App() {
   const [show, toggleMenu] = useState(false);
@@ -31,6 +32,7 @@ function App() {
         <TildeHeader></TildeHeader>
         <Routes>
           <Route path='/' element={<Board />} />
+          <Route path='/actions' element={<Actions/>} />
         </Routes>
       </Router>
     </div>
