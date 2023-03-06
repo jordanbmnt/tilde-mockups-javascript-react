@@ -37,7 +37,6 @@
 }
 
 .Nav-Bar{
-  /* display: none; */
   flex-flow: column;
   position: absolute;
   margin-left: 10px;
@@ -108,6 +107,16 @@ card::after{
   height:101%;
   background-image: linear-gradient(71deg, #160d36, #322361,
   #160d36);
+}
+
+.Close-Button{
+  position: absolute;
+  margin-left: 10px;
+  left: 60px;
+  top: 40px;
+  z-index: 200;
+  background-color: #3b2c68;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar {
