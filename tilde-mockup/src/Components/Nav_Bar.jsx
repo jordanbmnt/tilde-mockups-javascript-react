@@ -22,41 +22,41 @@ function NavBar() {
           </IconButton>
         </Tooltip>
       </Link>
-      <Link href="/actions" className='Nav-Option'>
+      <Link href='/actions' className='Nav-Option'>
         <Tooltip title='Actions' placement='right'>
           <IconButton>
             <ChartLine color='white' />
           </IconButton>
         </Tooltip>
       </Link>
-      <div className='Nav-Option'>
+      <Link href='#' className='Nav-Option'>
         <Tooltip title='Dashboard' placement='right'>
           <IconButton>
             <UserGear color='white' />
           </IconButton>
         </Tooltip>
-      </div>
-      <div className='Nav-Option'>
+      </Link>
+      <Link href='/review-performance' className='Nav-Option'>
         <Tooltip title='Review Performance' placement='right'>
           <IconButton>
             <Gauge color='white' />
           </IconButton>
         </Tooltip>
-      </div>
-      <div className='Nav-Option'>
+      </Link>
+      <Link target={"_blank"} href='https://umuzi.hesk.com/' className='Nav-Option'>
         <Tooltip title='Hesk' placement='right'>
           <IconButton>
             <Hand color='white' />
           </IconButton>
         </Tooltip>
-      </div>
-      <div className='Nav-Option'>
+      </Link>
+      <Link target={"_blank"} href='https://sites.google.com/umuzi.org/umuzi-recruits-home/whats-news?authuser=0&pli=1' className='Nav-Option'>
         <Tooltip title='Umuzi' placement='right'>
           <IconButton>
             <Atom color='white' />
           </IconButton>
         </Tooltip>
-      </div>
+      </Link>
     </div>
   );
 }

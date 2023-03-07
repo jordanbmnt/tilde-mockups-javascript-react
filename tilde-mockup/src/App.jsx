@@ -6,6 +6,7 @@ import Board from "./Pages/Board_Page";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { useState } from "react";
 import Actions from "./Pages/Actions_Page";
+import Review from "./Pages/Review_Performance";
 
 function App() {
   const [show, toggleMenu] = useState(false);
@@ -15,9 +16,14 @@ function App() {
       {show ? (
         <div>
           <NavBar className='Nav-Bar'></NavBar>
-          <X className="Close-Button" color="white" size={18} onClick={() => {
-            toggleMenu(!show);
-          }}></X>
+          <X
+            className='Close-Button'
+            color='white'
+            size={18}
+            onClick={() => {
+              toggleMenu(!show);
+            }}
+          ></X>
         </div>
       ) : (
         <List
@@ -32,7 +38,8 @@ function App() {
         <TildeHeader></TildeHeader>
         <Routes>
           <Route path='/' element={<Board />} />
-          <Route path='/actions' element={<Actions/>} />
+          <Route path='/actions' element={<Actions />} />
+          <Route path='/review-performance' element={<Review />} />
         </Routes>
       </Router>
     </div>
