@@ -7,6 +7,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { useState } from "react";
 import Actions from "./Pages/Actions_Page";
 import Review from "./Pages/Review_Performance";
+import Profile from "./Pages/Profile_Page";
 
 function App() {
   const [show, toggleMenu] = useState(false);
@@ -40,6 +41,7 @@ function App() {
           <Route path='/' element={<Board />} />
           <Route path='/actions' element={<Actions />} />
           <Route path='/review-performance' element={<Review />} />
+          <Route path='/profile' element={<Profile/>} />
         </Routes>
       </Router>
     </div>

@@ -12,9 +12,9 @@ import { Tooltip, IconButton, Link } from "@mui/material";
 function NavBar() {
   return (
     <div className='Nav-Bar'>
-      <div className='Nav-Option, Profile'>
+      <Link href="/profile" className='Nav-Option, Profile'>
         <User size={32} color='white' />
-      </div>
+      </Link>
       <Link href='/' className='Nav-Option'>
         <Tooltip title='My Board' placement='right'>
           <IconButton>
