@@ -39,8 +39,8 @@ export default function Column(props) {
                 position: "sticky",
                 zIndex: 80,
                 backgroundImage:
-                  "linear-gradient(65deg, #130739, #170a43, #160b3c)",
-                borderRadius: "10px",
+                  "linear-gradient(65deg, #251757, #250f6e, #160b3c)",
+                borderRadius: "3px",
               }}
             >
               <Toolbar>
