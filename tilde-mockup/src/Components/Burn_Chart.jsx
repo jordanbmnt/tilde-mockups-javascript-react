@@ -7,15 +7,23 @@ export default function BurnChart() {
     <Paper
       sx={{
         backgroundColor: "#324361",
-        borderRadius: '10px',
-        padding: '10px'
+        borderRadius: "10px",
+        padding: "10px",
       }}
     >
       <Plot
         data={[
           {
-            x: [1, 2, 3, 20],
-            y: [2, 6, 3, 10],
+            x: [0, 2, 3, 20],
+            y: [0, 6, 3, 10],
+            type: "scatter",
+            mode: "lines+markers",
+            marker: { color: "red" },
+            line: { color: "white" },
+          },
+          {
+            x: [0, 3, 5, 20],
+            y: [0, 6, 5, 15],
             type: "scatter",
             mode: "lines+markers",
             marker: { color: "red" },

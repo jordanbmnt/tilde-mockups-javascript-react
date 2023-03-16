@@ -8,10 +8,10 @@ import {
 } from "phosphor-react";
 import { Tooltip, IconButton, Link } from "@mui/material";
 
-function NavBar() {
+export default function NavBar() {
   return (
     <div className='Nav-Bar'>
-      <Link href="/profile" className='Nav-Option, Profile'>
+      <Link href='/profile' className='Nav-Option, Profile'>
         <User size={32} color='white' />
       </Link>
       <Link href='/' className='Nav-Option'>
@@ -35,14 +35,22 @@ function NavBar() {
           </IconButton>
         </Tooltip>
       </Link>
-      <Link target={"_blank"} href='https://umuzi.hesk.com/' className='Nav-Option'>
+      <Link
+        target={"_blank"}
+        href='https://umuzi.hesk.com/'
+        className='Nav-Option'
+      >
         <Tooltip title='Hesk' placement='right'>
           <IconButton>
             <Hand color='white' />
           </IconButton>
         </Tooltip>
       </Link>
-      <Link target={"_blank"} href='https://sites.google.com/umuzi.org/umuzi-recruits-home/whats-news?authuser=0&pli=1' className='Nav-Option'>
+      <Link
+        target={"_blank"}
+        href='https://sites.google.com/umuzi.org/umuzi-recruits-home/whats-news?authuser=0&pli=1'
+        className='Nav-Option'
+      >
         <Tooltip title='Umuzi' placement='right'>
           <IconButton>
             <Atom color='white' />
@@ -52,5 +60,3 @@ function NavBar() {
     </div>
   );
 }
-
-export default NavBar;
