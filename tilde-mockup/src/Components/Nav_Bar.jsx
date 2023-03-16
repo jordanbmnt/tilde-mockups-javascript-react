@@ -2,7 +2,6 @@ import {
   User,
   Presentation,
   ChartLine,
-  UserGear,
   Gauge,
   Hand,
   Atom,
@@ -26,13 +25,6 @@ function NavBar() {
         <Tooltip title='Actions' placement='right'>
           <IconButton>
             <ChartLine color='white' />
-          </IconButton>
-        </Tooltip>
-      </Link>
-      <Link href='#' className='Nav-Option'>
-        <Tooltip title='Dashboard' placement='right'>
-          <IconButton>
-            <UserGear color='white' />
           </IconButton>
         </Tooltip>
       </Link>
