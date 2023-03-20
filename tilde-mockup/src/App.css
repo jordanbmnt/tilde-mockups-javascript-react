@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Sono:wght@200&display=swap');
+
+
 body {
   background-color: #090221;
   overflow-x: hidden;
@@ -40,6 +43,7 @@ body {
   font-size: calc(10px + 1vmin);
   color: white;
   box-shadow: 5px 10px 10px 1px rgba(0, 0, 0, 0.078);
+  font-family: 'Sono', sans-serif;
 }
 
 .Nav-Bar {
@@ -96,7 +100,6 @@ body {
   background-image: linear-gradient(65deg, #090221, #100632,
       #090221);
   display: flex;
-  align-items: center;
   flex-direction: column;
   justify-content: space-evenly;
   color: #3b2c68;
