@@ -14,12 +14,15 @@ function Board() {
     <Box
       className='Board'
       sx={{
-        width: "90vw",
+        width: "94.3vw",
         height: "70vh",
-        overflow: "hidden",
+        overflowY: "hidden",
+        boxShadow: ' 5px 8px 17px #22125634'
       }}
     >
-      <Grid container spacing={3}>
+      <Grid sx={{
+        width: '1450px'
+      }} container spacing={3}>
         {headings.map((heading, i) => (
           <Column heading={heading} ColumnObject={CardInfo[i]}></Column>
         ))}

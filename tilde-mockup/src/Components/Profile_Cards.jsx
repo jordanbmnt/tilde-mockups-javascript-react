@@ -25,8 +25,8 @@ const ProfileCard = styled(Paper)(({ theme }) => ({
   display: "flex",
   flexFlow: "column",
   color: "#655696",
-  width: "24vw",
-  height: "66vh",
+  width: "380px",
+  height: "470px",
   boxSizing: "border-box",
   borderRadius: "7px",
   backgroundImage: "linear-gradient(65deg, #090221, #100632,#090221)",
@@ -35,6 +35,12 @@ const ProfileCard = styled(Paper)(({ theme }) => ({
   boxShadow: "1px 5px 10px 2px #091221",
   justifyContent: "start",
   alignItems: "center",
+  [theme.breakpoints.down("md")]: {
+    scale: '0.9'
+  },
+  [theme.breakpoints.down("sm")]: {
+    scale: '0.77'
+  }
 }));
 
 export const UserCard = () => {
@@ -55,13 +61,13 @@ export const UserCard = () => {
       <Typography
         sx={{
           marginBottom: "10px",
+          maxHeight: '180px',
+          overflowY: 'scroll',
+          padding: '1px 5px'
         }}
         variant='body1'
       >
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere voluptas
-        maiores blanditiis nulla ratione totam aperiam quae sint, architecto
-        iste corrupti asperiores nobis quia quidem excepturi, inventore,
-        voluptate necessitatibus adipisci deserunt. Labore nam deserunt.
+        Hi there! I am a passionate and experienced web developer with a keen eye for detail and a strong commitment to delivering high-quality work. I have a solid background in web development, including proficiency in multiple programming languages and frameworks. I thrive on challenges and enjoy working collaboratively with clients to bring their visions to life. With a strong focus on user experience, I am dedicated to creating websites that are not only visually appealing, but also easy to navigate and use. When I'm not coding, I enjoy staying up-to-date with the latest web development trends and technologies. Let's work together to create something amazing!
       </Typography>
       <Stack direction='row' spacing={4}>
         <Link>
@@ -109,13 +115,13 @@ export const WorkCard = () => {
       <Typography
         sx={{
           marginBottom: "10px",
+          maxHeight: '180px',
+          overflowY: 'scroll',
+          padding: '1px 5px'
         }}
         variant='body1'
       >
-        Testimonials: <br /> adipisicing elit. Facere voluptas maiores
-        blanditiis nulla ratione totam aperiam quae sint, architecto iste
-        corrupti asperiores nobis quia quidem excepturi, inventore, voluptate
-        necessitatibus adipisci deserunt. Labore nam deserunt.
+        Testimonials: <br /> I had the pleasure of working with Jordan on a recent project and I can confidently say that they are a skilled and professional developer. Throughout the project, they were incredibly responsive and always willing to go above and beyond to ensure that our website was not only functional, but also visually appealing and user-friendly. Their attention to detail and commitment to delivering high-quality work is truly impressive. I would highly recommend Jordan to anyone in need of a talented web developer.
       </Typography>
       <Stack direction='row' spacing={4}>
         <Link>

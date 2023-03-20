@@ -1,8 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Sono:wght@200&display=swap');
 
+html{
+  background-color: #090221;
+}
 
 body {
-  background-color: #090221;
   overflow-x: hidden;
 }
 
