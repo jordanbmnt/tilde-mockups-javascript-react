@@ -9,6 +9,8 @@ export default function BurnChart() {
         backgroundColor: "#324361",
         borderRadius: "10px",
         padding: "10px",
+        width: "80vw",
+        overflowX: "scroll"
       }}
     >
       <Plot
@@ -31,7 +33,6 @@ export default function BurnChart() {
           },
         ]}
         layout={{
-          width: 1250,
           height: 500,
           title: "Burn Chart",
           plot_bgcolor: "#324361",
@@ -42,6 +43,8 @@ export default function BurnChart() {
           xaxis: { color: "white" },
           yaxis: { color: "white" },
         }}
+        useResizeHandler={true}
+        style={{width: "1150px"}}
       />
     </Paper>
   );
