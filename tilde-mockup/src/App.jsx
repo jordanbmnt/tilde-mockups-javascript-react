@@ -41,7 +41,7 @@ function App() {
           <Route path='/' element={<Board />} />
           <Route path='/actions' element={<Actions />} />
           <Route path='/review-performance' element={<Review />} />
-          <Route path='/profile' element={<Profile/>} />
+          <Route path='/profile' element={<Profile />} />
         </Routes>
       </Router>
     </div>

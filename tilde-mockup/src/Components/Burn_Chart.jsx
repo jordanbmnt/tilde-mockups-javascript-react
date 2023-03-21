@@ -10,7 +10,7 @@ export default function BurnChart() {
         borderRadius: "10px",
         padding: "10px",
         width: "80vw",
-        overflowX: "scroll"
+        overflowX: "scroll",
       }}
     >
       <Plot
@@ -44,7 +44,7 @@ export default function BurnChart() {
           yaxis: { color: "white" },
         }}
         useResizeHandler={true}
-        style={{width: "1150px"}}
+        style={{ width: "1150px" }}
       />
     </Paper>
   );

@@ -6,15 +6,15 @@ export default function Profile() {
     flexFlow: "row",
     [theme.breakpoints.down("lg")]: {
       flexFlow: "column",
-      margin: '22vh auto',
-      justifyContent: 'center',
-      gap: '2em',
+      margin: "22vh auto",
+      justifyContent: "center",
+      gap: "2em",
     },
     [theme.breakpoints.down("md")]: {
-      gap: '1em',
+      gap: "1em",
     },
     [theme.breakpoints.down("sm")]: {
-      gap: '10px',
+      gap: "10px",
     },
     height: "100vh",
     width: "100vw",
