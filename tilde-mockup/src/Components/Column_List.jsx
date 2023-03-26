@@ -7,6 +7,7 @@ export default function ColumnList(prop) {
       sx={{
         display: "flex",
         flexFlow: "column",
+        paddingBottom: '30px'
       }}
     >
       {prop.CardObject.CardDetails.map((card) => (

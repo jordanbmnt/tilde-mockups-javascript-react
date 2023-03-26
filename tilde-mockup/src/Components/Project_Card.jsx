@@ -47,7 +47,7 @@ export default function ProjectCard(prop) {
             </Typography>
             <Typography
               sx={{
-                fontSize: "0.5rem",
+                fontSize: "0.58rem",
                 color: "whitesmoke",
                 listStyle: "none",
                 paddingLeft: "5px",
