@@ -1,6 +1,6 @@
 import { Container } from "@mui/material";
-import BurnChart from "../Components/Burn_Chart";
-import EventLog from "../Components/Event_Log";
+import BurnChart from "../Burn_Chart";
+import EventLog from "../Event_Log";
 
 export default function Actions() {
   return (
