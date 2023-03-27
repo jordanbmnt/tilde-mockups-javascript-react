@@ -1,30 +1,31 @@
 import "./Style/App.css";
 import NavBar from "../Nav_Bar";
 import TildeHeader from "../Tilde_Header";
-import { List, X } from "phosphor-react";
+import { List } from "phosphor-react";
 import Board from "./Board_Page";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Actions from "./Actions_Page";
 import Review from "./Review_Performance";
 import Profile from "./Profile_Page";
 
 function App() {
   const [show, toggleMenu] = useState(false);
-
+  const [openMenu, toggleOpenMenu] = useState(false);
+  useEffect(() => {
+    if (show) toggleOpenMenu(true);
+    else toggleOpenMenu(false);
+  }, [show]);
   return (
-    <div className='App'>
+    <div
+      className='App'
+      onClick={() => {
+        if (openMenu) toggleMenu(!show);
+      }}
+    >
       {show ? (
         <div>
           <NavBar className='Nav-Bar'></NavBar>
-          <X
-            className='Close-Button'
-            color='white'
-            size={18}
-            onClick={() => {
-              toggleMenu(!show);
-            }}
-          ></X>
         </div>
       ) : (
         <List
