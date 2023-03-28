@@ -39,7 +39,7 @@ export default function ProjectCard(prop) {
               color='text.secondary'
             ></Typography>
             <Typography
-              sx={{ fontSize: "0.6rem", color: "white", fontWeight: "bold" }}
+              sx={{ fontSize: "0.7rem", color: "white", fontWeight: "bold" }}
               variant='body2'
             >
               Reviewers:
@@ -47,7 +47,7 @@ export default function ProjectCard(prop) {
             </Typography>
             <Typography
               sx={{
-                fontSize: "0.58rem",
+                fontSize: "0.6rem",
                 color: "whitesmoke",
                 listStyle: "none",
                 paddingLeft: "5px",
