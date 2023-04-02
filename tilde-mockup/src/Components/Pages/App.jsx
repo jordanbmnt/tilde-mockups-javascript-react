@@ -1,13 +1,13 @@
 import "./Style/App.css";
 import NavBar from "../Nav_Bar";
 import TildeHeader from "../Tilde_Header";
+import Board from "./Board";
+import Actions from "./Actions";
+import Review from "./Review";
+import Profile from "./Profile";
 import { List } from "phosphor-react";
-import Board from "./Board_Page";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { useEffect, useState } from "react";
-import Actions from "./Actions_Page";
-import Review from "./Review_Performance";
-import Profile from "./Profile_Page";
 
 function App() {
   const [show, toggleMenu] = useState(false);
