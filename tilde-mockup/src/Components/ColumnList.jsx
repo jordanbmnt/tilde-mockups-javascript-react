@@ -1,5 +1,5 @@
 import { List, ListItem } from "@mui/material";
-import ProjectCard from "./Project_Card";
+import ProjectCard from "./ProjectCard";
 
 export default function ColumnList(prop) {
   return (

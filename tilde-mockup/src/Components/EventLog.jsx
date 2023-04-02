@@ -1,5 +1,5 @@
 import { Container, Stack, Typography } from "@mui/material";
-import EventItem from "./Event_Item";
+import EventItem from "./EventItem";
 
 export default function EventLog() {
   return (

@@ -7,7 +7,7 @@ import {
   Typography,
   useScrollTrigger,
 } from "@mui/material";
-import ColumnList from "./Column_List";
+import ColumnList from "./ColumnList";
 
 function ElevationScroll(props) {
   const { children, window } = props;

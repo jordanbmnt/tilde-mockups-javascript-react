@@ -1,5 +1,5 @@
 import { styled } from "@mui/material";
-import { UserCard, WorkCard } from "../Profile_Cards";
+import { UserCard, WorkCard } from "../ProfileCards";
 
 export default function Profile() {
   const Root = styled("div")(({ theme }) => ({

@@ -1,6 +1,6 @@
 import "./Style/App.css";
-import NavBar from "../Nav_Bar";
-import TildeHeader from "../Tilde_Header";
+import NavBar from "../NavBar";
+import TildeHeader from "../TildeHeader";
 import Board from "./Board";
 import Actions from "./Actions";
 import Review from "./Review";
