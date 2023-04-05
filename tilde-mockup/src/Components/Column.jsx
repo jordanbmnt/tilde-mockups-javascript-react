@@ -9,8 +9,7 @@ import {
 } from "@mui/material";
 import ColumnList from "./ColumnList";
 
-function ElevationScroll(props) {
-  const { children, window } = props;
+function ElevationScroll({ children, window }) {
   const trigger = useScrollTrigger({
     disableHysteresis: true,
     threshold: 0,
@@ -21,7 +20,7 @@ function ElevationScroll(props) {
   });
 }
 
-export default function Column(props) {
+export default function Column(prop) {
   return (
     <React.Fragment>
       <CssBaseline>
@@ -33,7 +32,7 @@ export default function Column(props) {
             marginTop: "10px",
           }}
         >
-          <ElevationScroll {...props}>
+          <ElevationScroll {...prop}>
             <AppBar
               sx={{
                 position: "sticky",
@@ -45,12 +44,12 @@ export default function Column(props) {
             >
               <Toolbar>
                 <Typography variant='body1' component='div'>
-                  {props.heading}({props.ColumnObject.CardDetails.length})
+                  {prop.heading}({prop.ColumnObject.CardDetails.length})
                 </Typography>
               </Toolbar>
             </AppBar>
           </ElevationScroll>
-          <ColumnList CardObject={props.ColumnObject}></ColumnList>
+          <ColumnList CardObject={prop.ColumnObject}></ColumnList>
         </Grid>
       </CssBaseline>
     </React.Fragment>

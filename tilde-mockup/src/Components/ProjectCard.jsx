@@ -7,7 +7,7 @@ import Typography from "@mui/material/Typography";
 import { Stack } from "@mui/material";
 import { Eye, Info, Play } from "phosphor-react";
 
-export default function ProjectCard(prop) {
+export default function ProjectCard({ CardInfo }) {
   return (
     <Box
       sx={{
@@ -26,13 +26,13 @@ export default function ProjectCard(prop) {
               color='text.secondary'
               gutterBottom
             >
-              {prop.CardInfo.ExtraInfo}
+              {CardInfo.ExtraInfo}
             </Typography>
             <Typography
               sx={{ fontSize: "1rem", color: "white" }}
               component='div'
             >
-              {prop.CardInfo.CardTitle}
+              {CardInfo.CardTitle}
             </Typography>
             <Typography
               sx={{ mb: 1.5, fontSize: "0.6rem", color: "white" }}
@@ -55,10 +55,8 @@ export default function ProjectCard(prop) {
               variant='body2'
               component='ul'
             >
-              {typeof prop.CardInfo.ReviewerList !== "string"
-                ? prop.CardInfo.ReviewerList.map((reviewer) => (
-                    <li>{reviewer}</li>
-                  ))
+              {typeof CardInfo.ReviewerList !== "string"
+                ? CardInfo.ReviewerList.map((reviewer) => <li>{reviewer}</li>)
                 : "No Reviewers"}
             </Typography>
           </CardContent>
